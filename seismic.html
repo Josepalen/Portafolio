@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seismic-Volcanic Event Detection — Jose Palenzuela Porcel</title>
+<meta name="description" content="Seismic-volcanic event detection using Distributed Acoustic Sensing and LSTM.">
+<style>
+:root{--bg:#f4f3ef;--ink:#202120;--muted:#6d726e;--line:#d9d8d2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1040px,90%);margin:auto}header{padding:22px 0;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-size:13px;font-weight:750;letter-spacing:.05em}
+.navright{display:flex;gap:18px;align-items:center;color:var(--muted);font-size:12px}
+.lang{border:1px solid var(--line);border-radius:30px;background:transparent;padding:7px 13px;cursor:pointer;color:var(--ink)}
+main{padding:76px 0 90px}.eyebrow,.num{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;font-weight:500;margin:20px 0;max-width:900px}
+.lead{font-size:19px;max-width:760px;color:#555b57}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}
+.tag{border:1px solid var(--line);border-radius:30px;padding:6px 12px;font-size:12px;color:#555b57}
+.heroimg{width:100%;display:block;max-height:480px;object-fit:contain;background:#fff;border:1px solid var(--line);margin:34px 0 12px}
+.meta{display:flex;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin-top:18px}
+section{padding:48px 0;border-top:1px solid var(--line)}.head{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start}
+h2{font-size:clamp(25px,3.5vw,38px);line-height:1.15;letter-spacing:-.035em;font-weight:500;margin:0;max-width:700px}
+.copy{max-width:760px;margin:22px 0 0 174px;color:#555b57}.figure{margin:30px 0 0 174px}
+.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff}.figure.figure-sm{max-width:420px;margin:34px auto 12px;text-align:center}.caption{font-size:12px;color:var(--muted);margin-top:10px}
+footer{padding:25px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+@media(max-width:700px){main{padding-top:55px}.head{grid-template-columns:1fr;gap:10px}.copy,.figure{margin-left:0}.figure.figure-sm{max-width:100%;margin:28px auto 12px}.meta{gap:12px}.navright{gap:10px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="index.html">JOSE PALENZUELA PORCEL</a><div class="navright"><a href="index.html" data-t="back">← Portfolio</a><button class="lang" id="lang">ES</button></div></div></header>
+<main class="wrap">
+<div class="eyebrow" data-t="eyebrow">BACHELOR'S THESIS · 2024 · CITIC-UGR</div>
+<h1 data-t="title">Seismic-Volcanic Event Detection using DAS and LSTM</h1>
+<p class="lead" data-t="lead">Automatic detection of seismic-volcanic events from Distributed Acoustic Sensing signals, using data preparation and recurrent neural networks (LSTM).</p>
+<div class="tags"><span class="tag">DAS</span><span class="tag">Delta Strain</span><span class="tag">LSTM</span><span class="tag">Python</span><span class="tag">Signal processing</span></div>
+<img class="heroimg" src="assets/seismic-energy.png" alt="Illustration of ground vibrations detected by a distributed acoustic sensing fibre">
+<div class="meta"><span>University of Granada · CITIC-UGR</span><span>Granada, Spain</span><span>2019–2024</span></div>
+<section><div class="head"><div class="num">01 / <span data-t="overviewLabel">OVERVIEW</span></div><h2 data-t="overviewTitle">Detecting seismic-volcanic activity through fibre-optic sensing.</h2></div>
+<p class="copy" data-t="overview">This Bachelor's thesis focused on the automatic detection of seismic-volcanic events using Distributed Acoustic Sensing (DAS). The work combined signal processing and data preparation with a recurrent neural network (LSTM) to identify relevant events in measurements acquired along optical fibre.</p></section>
+<section><div class="head"><div class="num">02 / <span data-t="signalsLabel">SIGNAL RECORDING</span></div><h2 data-t="signalsTitle">Reading event signatures along the sensing fibre.</h2></div>
+<p class="copy" data-t="signalsCopy">The figure shows a Delta Strain representation over time and distance. Variations in the recorded signal provide the observations used to study and characterize seismic-volcanic activity.</p>
+<figure class="figure"><img src="assets/seismic-delta-strain.png" alt="Delta Strain heatmap showing a seismic event across distance and time"><figcaption class="caption" data-t="signalsCaption">Delta Strain representation of the recorded event across the fibre and over time.</figcaption></figure></section>
+<section><div class="head"><div class="num">03 / <span data-t="methodLabel">METHODOLOGY</span></div><h2 data-t="methodTitle">Signal processing and recurrent neural networks.</h2></div>
+<p class="copy" data-t="methodCopy">The project involved preparing DAS data and applying an LSTM recurrent neural network for automatic event detection. Further details, model configurations and evaluation results can be added as supporting materials are incorporated.</p>
+<figure class="figure figure-sm"><img src="assets/lstm-architecture.png" alt="Diagram of an LSTM recurrent neural network cell, showing its gates and memory states"><figcaption class="caption" data-t="lstmCaption">LSTM recurrent neural network architecture.</figcaption></figure>
+<p class="copy" data-t="predictionCopy">The LSTM network is used to predict seismic events associated with volcanic activity on La Palma, based on patterns learned from the DAS signal data.</p></section>
+</main><footer><div class="wrap"><a href="index.html" data-t="backFooter">← Back to portfolio</a><span> · JOSE PALENZUELA PORCEL</span></div></footer>
+<script>
+const T={en:{
+back:"← Portfolio",eyebrow:"BACHELOR'S THESIS · 2024 · CITIC-UGR",title:"Seismic-Volcanic Event Detection using DAS and LSTM",
+lead:"Automatic detection of seismic-volcanic events from Distributed Acoustic Sensing signals, using data preparation and recurrent neural networks (LSTM).",
+overviewLabel:"OVERVIEW",overviewTitle:"Detecting seismic-volcanic activity through fibre-optic sensing.",
+overview:"This Bachelor's thesis focused on the automatic detection of seismic-volcanic events using Distributed Acoustic Sensing (DAS). The work combined signal processing and data preparation with a recurrent neural network (LSTM) to identify relevant events in measurements acquired along optical fibre.",
+signalsLabel:"SIGNAL RECORDING",signalsTitle:"Reading event signatures along the sensing fibre.",
+signalsCopy:"The figure shows a Delta Strain representation over time and distance. Variations in the recorded signal provide the observations used to study and characterize seismic-volcanic activity.",
+signalsCaption:"Delta Strain representation of the recorded event across the fibre and over time.",
+methodLabel:"METHODOLOGY",methodTitle:"Signal processing and recurrent neural networks.",
+methodCopy:"The project involved preparing DAS data and applying an LSTM recurrent neural network for automatic event detection. Further details, model configurations and evaluation results can be added as supporting materials are incorporated.",
+lstmCaption:"LSTM recurrent neural network architecture.",predictionCopy:"The LSTM network is used to predict seismic events associated with volcanic activity on La Palma, based on patterns learned from the DAS signal data.",backFooter:"← Back to portfolio"},
+es:{
+back:"← Portafolio",eyebrow:"TRABAJO FIN DE GRADO · 2024 · CITIC-UGR",title:"Detección de eventos sísmico-volcánicos mediante DAS y LSTM",
+lead:"Detección automática de eventos sísmico-volcánicos a partir de señales Distributed Acoustic Sensing, mediante preparación de datos y redes neuronales recurrentes (LSTM).",
+overviewLabel:"INTRODUCCIÓN",overviewTitle:"Detección de actividad sísmico-volcánica mediante fibra óptica.",
+overview:"Este Trabajo Fin de Grado se centró en la detección automática de eventos sísmico-volcánicos mediante Distributed Acoustic Sensing (DAS). El trabajo combinó procesamiento de señales y preparación de datos con una red neuronal recurrente LSTM para identificar eventos relevantes en las medidas adquiridas a lo largo de la fibra óptica.",
+signalsLabel:"REGISTRO DE SEÑALES",signalsTitle:"Identificación de eventos en las señales de la fibra.",
+signalsCopy:"La figura muestra una representación Delta Strain en función del tiempo y la distancia. Las variaciones de la señal registrada proporcionan las observaciones utilizadas para estudiar y caracterizar la actividad sísmico-volcánica.",
+signalsCaption:"Representación Delta Strain del evento registrado a lo largo de la fibra y durante el intervalo temporal mostrado.",
+methodLabel:"METODOLOGÍA",methodTitle:"Procesamiento de señales y redes neuronales recurrentes.",
+methodCopy:"El proyecto incluyó la preparación de datos DAS y la aplicación de una red neuronal recurrente LSTM para la detección automática de eventos. Se pueden incorporar más detalles, configuraciones del modelo y resultados de evaluación a medida que se añadan materiales de apoyo.",
+lstmCaption:"Arquitectura de la red neuronal recurrente LSTM.",predictionCopy:"Esta red neuronal LSTM se utiliza para predecir eventos sísmicos asociados a la actividad volcánica de La Palma, a partir de patrones aprendidos de las señales DAS.",backFooter:"← Volver al portafolio"}};
+let l="en";document.getElementById("lang").onclick=()=>{l=l==="en"?"es":"en";document.documentElement.lang=l;document.querySelectorAll("[data-t]").forEach(e=>{if(T[l][e.dataset.t])e.textContent=T[l][e.dataset.t]});document.getElementById("lang").textContent=l==="en"?"ES":"EN"};
+</script></body></html>

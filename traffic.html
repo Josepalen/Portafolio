@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Urban Traffic Analysis with DAS — Jose Palenzuela Porcel</title><meta name="description" content="Urban traffic detection and characterization using Distributed Acoustic Sensing."><style>
+:root{--bg:#f4f3ef;--ink:#202120;--muted:#6d726e;--line:#d9d8d2;--card:#ebeae5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}header{padding:22px 0;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-size:13px;font-weight:750;letter-spacing:.05em}.navright{display:flex;gap:18px;align-items:center;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.lang{border:1px solid var(--line);border-radius:30px;background:transparent;padding:6px 11px;color:var(--ink);cursor:pointer}.back{color:var(--muted)}main{padding-bottom:80px}.hero{padding:85px 0 42px}.eyebrow,.label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}h1{font-size:clamp(42px,7vw,82px);letter-spacing:-.06em;line-height:1.02;font-weight:550;max-width:900px;margin:22px 0}.lead{max-width:720px;color:#555b57;font-size:18px}.tags{display:flex;gap:9px;flex-wrap:wrap;margin:28px 0}.tag{border:1px solid var(--line);padding:6px 10px;border-radius:3px;font-size:11px;color:var(--muted)}.heroimg{width:100%;height:auto;max-height:520px;object-fit:contain;background:#e7e8e4;border-radius:4px;margin-top:24px}.meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}section{padding:68px 0;border-bottom:1px solid var(--line)}.head{display:grid;grid-template-columns:150px 1fr;gap:24px;margin-bottom:28px}.num{font-size:11px;color:var(--muted);letter-spacing:.1em}h2{font-size:clamp(28px,4vw,43px);line-height:1.1;letter-spacing:-.045em;font-weight:500;margin:0}p.copy{max-width:760px;color:#505652}.figure{margin:32px 0 12px;background:#e9e9e5;padding:12px;border-radius:4px}.figure img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}.caption{font-size:12px;color:var(--muted);margin:10px 2px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.note{padding:20px;background:var(--card);border-radius:4px}.note h3{margin:0 0 8px;font-size:16px}.note p{margin:0;color:#555b57;font-size:14px}.footer{padding:26px 0;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:14px}@media(max-width:700px){.hero{padding-top:58px}.head{grid-template-columns:1fr;gap:10px}.two{grid-template-columns:1fr}.navright{gap:10px}.footer{flex-direction:column}}
+</style></head><body><header><div class="wrap nav"><a class="brand" href="index.html">JOSE PALENZUELA PORCEL</a><div class="navright"><a class="back" href="index.html" data-t="back">← Portfolio</a><button class="lang" id="lang">ES</button></div></div></header><main class="wrap"><div class="hero"><div class="eyebrow" data-t="eyebrow">MASTER'S THESIS · 2026 · CITIC-UGR</div><h1 data-t="title">Urban Traffic Analysis using Distributed Acoustic Sensing</h1><p class="lead" data-t="lead">Detection and characterization of urban traffic through fibre-optic sensing, signal processing and trajectory analysis.</p><div class="tags"><span class="tag">DAS</span><span class="tag">Delta Strain</span><span class="tag">Python</span><span class="tag">MATLAB</span><span class="tag">Signal processing</span></div><img class="heroimg" src="assets/traffic-schematic.png" alt="Conceptual diagram of a moving car generating vibrations detected by an optical fibre beneath the road"><div class="meta"><span>University of Granada · CITIC-UGR</span><span>Granada, Spain</span><span>2025–2026</span></div></div>
+<section><div class="head"><div class="num">01 / <span data-t="overviewLabel">OVERVIEW</span></div><h2 data-t="overviewTitle">Understanding traffic through fibre-optic signals.</h2></div><p class="copy" data-t="overview">This Master's thesis explores the detection and characterization of urban traffic using Distributed Acoustic Sensing (DAS). The work focuses on extracting traffic-related information from signals measured along optical fibre, with particular attention to vehicle trajectories, speed estimation and the identification of congestion patterns.</p></section>
+<section><div class="head"><div class="num">02 / <span data-t="signalsLabel">SIGNAL ANALYSIS</span></div><h2 data-t="signalsTitle">From Delta Strain measurements to traffic events.</h2></div><p class="copy" data-t="signalsCopy">The figure shows Delta Strain signals recorded at multiple spatial points. Disturbances appear across the sensing points and time samples, providing the signal information used in the subsequent analysis.</p><figure class="figure"><img src="assets/delta-strain.png" alt="Delta Strain signals across spatial points and time samples"><figcaption class="caption" data-t="signalsCaption">Delta Strain signals recorded at the spatial points along the sensing fibre.</figcaption></figure></section>
+<section><div class="head"><div class="num">03 / <span data-t="trajectoriesLabel">TRAJECTORY ANALYSIS</span></div><h2 data-t="trajectoriesTitle">Reconstructing vehicle movement.</h2></div><p class="copy" data-t="trajectoriesCopy">The combined trajectory visualization represents 22 detected vehicles. Each trajectory is plotted over the spatial points, with speed estimates annotated and highlighted areas indicating the traffic zones considered in the analysis.</p><figure class="figure"><img src="assets/vehicle-trajectories.png" alt="Combined trajectories of 22 vehicles, speed annotations and traffic zones"><figcaption class="caption" data-t="trajectoriesCaption">Combined vehicle trajectories, estimated speeds and highlighted traffic zones.</figcaption></figure></section>
+<section><div class="head"><div class="num">04 / <span data-t="methodsLabel">METHODS &amp; TOOLS</span></div><h2 data-t="methodsTitle">Signal processing, data analysis and visualization.</h2></div><div class="two"><div class="note"><h3 data-t="methodsA">Signal processing</h3><p data-t="methodsAText">Processing and exploration of experimental DAS data to identify relevant events and signal characteristics.</p></div><div class="note"><h3 data-t="methodsB">Trajectory characterization</h3><p data-t="methodsBText">Analysis of vehicle trajectories and speed estimates to study circulation patterns and potential congestion.</p></div><div class="note"><h3 data-t="methodsC">Python &amp; MATLAB</h3><p data-t="methodsCText">Development of scripts for signal processing, data analysis and visualization.</p></div><div class="note"><h3 data-t="methodsD">Distributed Acoustic Sensing</h3><p data-t="methodsDText">Use of optical fibre as a distributed sensing medium for observing traffic-related events.</p></div></div></section>
+<section><div class="head"><div class="num">05 / <span data-t="scopeLabel">PROJECT SCOPE</span></div><h2 data-t="scopeTitle">Research context.</h2></div><p class="copy" data-t="scope">This project was developed as the Master's thesis in Telecommunications Engineering at the University of Granada, within the research experience at CITIC-UGR.</p></section>
+<div class="footer"><a href="index.html" data-t="footerBack">← Jose Palenzuela Porcel</a><span data-t="footerCopy">© 2026 · Portfolio</span><a href="mailto:josebenalua10@gmail.com">josebenalua10@gmail.com ↗</a></div></main>
+<script>
+const T={
+  en:{
+    back:"← Portfolio",
+    eyebrow:"MASTER'S THESIS · 2026 · CITIC-UGR",
+    title:"Urban Traffic Analysis using Distributed Acoustic Sensing",
+    lead:"Detection and characterization of urban traffic through fibre-optic sensing, signal processing and trajectory analysis.",
+    overviewLabel:"OVERVIEW",
+    overviewTitle:"Understanding traffic through fibre-optic signals.",
+    overview:"This Master's thesis explores the detection and characterization of urban traffic using Distributed Acoustic Sensing (DAS). The work focuses on extracting traffic-related information from signals measured along optical fibre, with particular attention to vehicle trajectories, speed estimation and the identification of congestion patterns.",
+    signalsLabel:"SIGNAL ANALYSIS",
+    signalsTitle:"From Delta Strain measurements to traffic events.",
+    signalsCopy:"The figure shows Delta Strain signals recorded at multiple spatial points. Disturbances appear across the sensing points and time samples, providing the signal information used in the subsequent analysis.",
+    signalsCaption:"Delta Strain signals recorded at the spatial points along the sensing fibre.",
+    trajectoriesLabel:"TRAJECTORY ANALYSIS",
+    trajectoriesTitle:"Reconstructing vehicle movement.",
+    trajectoriesCopy:"The combined trajectory visualization represents 22 detected vehicles. Each trajectory is plotted over the spatial points, with speed estimates annotated and highlighted areas indicating the traffic zones considered in the analysis.",
+    trajectoriesCaption:"Combined vehicle trajectories, estimated speeds and highlighted traffic zones.",
+    methodsLabel:"METHODS & TOOLS",
+    methodsTitle:"Signal processing, data analysis and visualization.",
+    methodsA:"Signal processing",
+    methodsAText:"Processing and exploration of experimental DAS data to identify relevant events and signal characteristics.",
+    methodsB:"Trajectory characterization",
+    methodsBText:"Analysis of vehicle trajectories and speed estimates to study circulation patterns and potential congestion.",
+    methodsC:"Python & MATLAB",
+    methodsCText:"Development of scripts for signal processing, data analysis and visualization.",
+    methodsD:"Distributed Acoustic Sensing",
+    methodsDText:"Use of optical fibre as a distributed sensing medium for observing traffic-related events.",
+    scopeLabel:"PROJECT SCOPE",
+    scopeTitle:"Research context.",
+    scope:"This project was developed as the Master's thesis in Telecommunications Engineering at the University of Granada, within the research experience at CITIC-UGR.",
+    footerBack:"← Jose Palenzuela Porcel",
+    footerCopy:"© 2026 · Portfolio"
+  },
+  es:{
+    back:"← Portafolio",
+    eyebrow:"TRABAJO FIN DE MÁSTER · 2026 · CITIC-UGR",
+    title:"Análisis del tráfico urbano mediante Distributed Acoustic Sensing",
+    lead:"Detección y caracterización del tráfico urbano mediante sensado por fibra óptica, procesamiento de señales y análisis de trayectorias.",
+    overviewLabel:"DESCRIPCIÓN",
+    overviewTitle:"Comprender el tráfico a través de señales de fibra óptica.",
+    overview:"Este Trabajo Fin de Máster aborda la detección y caracterización del tráfico urbano mediante Distributed Acoustic Sensing (DAS). El trabajo se centra en extraer información relacionada con el tráfico a partir de señales medidas a lo largo de una fibra óptica, prestando especial atención a las trayectorias de los vehículos, la estimación de velocidades y la identificación de patrones de congestión.",
+    signalsLabel:"ANÁLISIS DE SEÑALES",
+    signalsTitle:"De las medidas Delta Strain a los eventos de tráfico.",
+    signalsCopy:"La figura muestra señales Delta Strain registradas en múltiples puntos espaciales. Las perturbaciones aparecen a lo largo de los puntos de sensado y las muestras temporales, proporcionando la información utilizada en el análisis posterior.",
+    signalsCaption:"Señales Delta Strain registradas en los puntos espaciales a lo largo de la fibra de sensado.",
+    trajectoriesLabel:"ANÁLISIS DE TRAYECTORIAS",
+    trajectoriesTitle:"Reconstrucción del movimiento de los vehículos.",
+    trajectoriesCopy:"La visualización de trayectorias combinadas representa 22 vehículos detectados. Cada trayectoria se representa sobre los puntos espaciales, con velocidades estimadas y zonas resaltadas que indican las áreas de tráfico consideradas en el análisis.",
+    trajectoriesCaption:"Trayectorias combinadas de vehículos, velocidades estimadas y zonas de tráfico destacadas.",
+    methodsLabel:"MÉTODOS Y HERRAMIENTAS",
+    methodsTitle:"Procesamiento de señales, análisis y visualización de datos.",
+    methodsA:"Procesamiento de señales",
+    methodsAText:"Procesamiento y exploración de datos DAS experimentales para identificar eventos relevantes y características de las señales.",
+    methodsB:"Caracterización de trayectorias",
+    methodsBText:"Análisis de trayectorias de vehículos y estimaciones de velocidad para estudiar patrones de circulación y posibles congestiones.",
+    methodsC:"Python y MATLAB",
+    methodsCText:"Desarrollo de scripts para procesamiento de señales, análisis y visualización de datos.",
+    methodsD:"Distributed Acoustic Sensing",
+    methodsDText:"Uso de fibra óptica como medio de sensado distribuido para observar eventos relacionados con el tráfico.",
+    scopeLabel:"CONTEXTO DEL PROYECTO",
+    scopeTitle:"Contexto de investigación.",
+    scope:"Este proyecto se desarrolló como Trabajo Fin de Máster en Ingeniería de Tecnologías de Telecomunicación en la Universidad de Granada, en el marco de la experiencia investigadora en CITIC-UGR.",
+    footerBack:"← Jose Palenzuela Porcel",
+    footerCopy:"© 2026 · Portafolio"
+  }
+};
+let lang="en";
+document.getElementById("lang").addEventListener("click",()=>{
+  lang=lang==="en"?"es":"en";
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>{
+    const k=e.dataset.t;
+    if(T[lang][k])e.textContent=T[lang][k];
+  });
+  document.getElementById("lang").textContent=lang==="en"?"ES":"EN";
+});
+</script></body></html>
