@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIBERGUARD — Jose Palenzuela Porcel</title>
+<meta name="description" content="FIBERGUARD - Intrusion detection using Distributed Acoustic Sensing (DAS) for critical infrastructure protection.">
+<style>
+:root{--bg:#f4f3ef;--ink:#202120;--muted:#6d726e;--line:#d9d8d2;--card:#ebeae5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}header{padding:22px 0;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-size:13px;font-weight:750;letter-spacing:.05em}
+.navright{display:flex;gap:18px;align-items:center;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.lang{border:1px solid var(--line);border-radius:30px;background:transparent;padding:6px 11px;color:var(--ink);cursor:pointer}.back{color:var(--muted)}
+main{padding-bottom:80px}.hero{padding:85px 0 42px}.eyebrow,.label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(42px,7vw,82px);letter-spacing:-.06em;line-height:1.02;font-weight:550;max-width:900px;margin:22px 0}
+.lead{max-width:720px;color:#555b57;font-size:18px}.tags{display:flex;gap:9px;flex-wrap:wrap;margin:28px 0}
+.tag{border:1px solid var(--line);padding:6px 10px;border-radius:3px;font-size:11px;color:var(--muted)}
+.heroimg{width:100%;height:auto;max-height:520px;object-fit:contain;background:#e7e8e4;border-radius:4px;margin-top:24px}
+.meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+section{padding:68px 0;border-bottom:1px solid var(--line)}.head{display:grid;grid-template-columns:150px 1fr;gap:24px;margin-bottom:28px}
+.num{font-size:11px;color:var(--muted);letter-spacing:.1em}h2{font-size:clamp(28px,4vw,43px);line-height:1.1;letter-spacing:-.045em;font-weight:500;margin:0}
+p.copy{max-width:760px;color:#505652}.bullets{max-width:760px;padding-left:20px;color:#505652;margin:16px 0}.bullets li{margin:8px 0}
+.figure{margin:32px 0 12px;background:#e9e9e5;padding:12px;border-radius:4px}.figure img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}
+.caption{font-size:12px;color:var(--muted);margin:10px 2px 0}
+.footer{padding:26px 0;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:14px}
+@media(max-width:700px){.hero{padding-top:58px}.head{grid-template-columns:1fr;gap:10px}.navright{gap:10px}.footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html">JOSE PALENZUELA PORCEL</a><div class="navright"><a class="back" href="index.html" data-t="back">← Portfolio</a><button class="lang" id="lang">ES</button></div></div></header>
+<main class="wrap">
+<div class="hero">
+  <div class="eyebrow" data-t="eyebrow">RESEARCH PROJECT · DAS · CRITICAL INFRASTRUCTURE</div>
+  <h1 data-t="title">FIBERGUARD - Intrusion Detection using DAS</h1>
+  <p class="lead" data-t="lead">FIBERGUARD is a research project aimed at monitoring and protecting critical infrastructure.</p>
+  <div class="tags"><span class="tag">DAS</span><span class="tag">Signal processing</span><span class="tag">Optical fibre</span><span class="tag">Simulation</span><span class="tag">Anomaly detection</span></div>
+  <img class="heroimg" src="assets/diagrama1.png" alt="FIBERGUARD concentric optical fibre rings diagram">
+  <div class="meta"><span>FIBERGUARD Project</span><span>Granada, Spain</span><span>DAS · Perimeter Security</span></div>
+</div>
+
+<section>
+  <div class="head"><div class="num">01 / <span data-t="descLabel">DESCRIPTION</span></div><h2 data-t="descTitle">Concentric optical-fibre perimeter monitoring.</h2></div>
+  <p class="copy" data-t="descCopy">The proposal establishes an architecture based on two concentric optical-fibre rings that allow monitoring the perimeter of a facility and analyzing acoustic and mechanical disturbances associated with potential intrusion events.</p>
+</section>
+
+<section>
+  <div class="head"><div class="num">02 / <span data-t="archLabel">SYSTEM ARCHITECTURE</span></div><h2 data-t="archTitle">Two-layer detection around the protected facility.</h2></div>
+  <p class="copy" data-t="archIntro">The architecture uses two concentric optical-fibre rings:</p>
+  <ul class="bullets" data-t="archList">
+    <li><strong>Outer ring:</strong> provides a first layer of perimeter monitoring.</li>
+    <li><strong>Inner ring:</strong> establishes a second detection layer around the protected facility.</li>
+  </ul>
+  <p class="copy" data-t="archOutro">This configuration makes it possible to study the response of each ring independently and explore the possibility of temporally relating the detections obtained in both layers.</p>
+</section>
+
+<section>
+  <div class="head"><div class="num">03 / <span data-t="simLabel">SCENARIO SIMULATION</span></div><h2 data-t="simTitle">Modeling approach trajectories and sensor responses.</h2></div>
+  <p class="copy" data-t="simCopy">The environment representing an industrial facility protected by the two fibre rings is simulated. The simulator makes it possible to define event trajectories and generate the responses in the distributed sensors along each ring. In this way, it is possible to detect different approach scenarios to the infrastructure.</p>
+  <figure class="figure"><img src="assets/diagrama2.png" alt="Simulation diagram of an industrial facility protected by two concentric optical-fibre rings"><figcaption class="caption" data-t="simCaption">Simulated industrial scenario with event trajectories and two concentric fibre-optic rings.</figcaption></figure>
+</section>
+
+<section>
+  <div class="head"><div class="num">04 / <span data-t="procLabel">SIGNAL PROCESSING &amp; DETECTION</span></div><h2 data-t="procTitle">Robust anomaly detection and energy mapping.</h2></div>
+  <p class="copy" data-t="procIntro">The implemented processing includes:</p>
+  <ul class="bullets" data-t="procList">
+    <li>Energy calculation using sliding time windows.</li>
+    <li>Adaptive estimation of the baseline level for each sensor.</li>
+    <li>Anomaly detection using thresholds based on robust statistics.</li>
+    <li>Identification of active sensors and temporal and spatial localization of detections.</li>
+  </ul>
+  <p class="copy" data-t="procOutro">The results are represented using energy maps that allow visualizing the evolution of disturbances along the fibre and facilitating the analysis of detected events.</p>
+  <figure class="figure"><img src="assets/energia.png" alt="Energy map showing the evolution of disturbances along the optical fibre"><figcaption class="caption" data-t="energyCaption">Energy map visualizing the temporal and spatial evolution of detected events along the fibre.</figcaption></figure>
+</section>
+
+<div class="footer"><a href="index.html" data-t="footerBack">← Jose Palenzuela Porcel</a><span data-t="footerCopy">© 2026 · Portfolio</span><a href="mailto:josebenalua10@gmail.com">josebenalua10@gmail.com ↗</a></div>
+</main>
+<script>
+const T={
+  en:{
+    back:"← Portfolio",
+    eyebrow:"RESEARCH PROJECT · DAS · CRITICAL INFRASTRUCTURE",
+    title:"FIBERGUARD - Intrusion Detection using DAS",
+    lead:"FIBERGUARD is a research project aimed at monitoring and protecting critical infrastructure.",
+    descLabel:"DESCRIPTION",
+    descTitle:"Concentric optical-fibre perimeter monitoring.",
+    descCopy:"The proposal establishes an architecture based on two concentric optical-fibre rings that allow monitoring the perimeter of a facility and analyzing acoustic and mechanical disturbances associated with potential intrusion events.",
+    archLabel:"SYSTEM ARCHITECTURE",
+    archTitle:"Two-layer detection around the protected facility.",
+    archIntro:"The architecture uses two concentric optical-fibre rings:",
+    archList:"<li><strong>Outer ring:</strong> provides a first layer of perimeter monitoring.</li><li><strong>Inner ring:</strong> establishes a second detection layer around the protected facility.</li>",
+    archOutro:"This configuration makes it possible to study the response of each ring independently and explore the possibility of temporally relating the detections obtained in both layers.",
+    simLabel:"SCENARIO SIMULATION",
+    simTitle:"Modeling approach trajectories and sensor responses.",
+    simCopy:"The environment representing an industrial facility protected by the two fibre rings is simulated. The simulator makes it possible to define event trajectories and generate the responses in the distributed sensors along each ring. In this way, it is possible to detect different approach scenarios to the infrastructure.",
+    simCaption:"Simulated industrial scenario with event trajectories and two concentric fibre-optic rings.",
+    procLabel:"SIGNAL PROCESSING & DETECTION",
+    procTitle:"Robust anomaly detection and energy mapping.",
+    procIntro:"The implemented processing includes:",
+    procList:"<li>Energy calculation using sliding time windows.</li><li>Adaptive estimation of the baseline level for each sensor.</li><li>Anomaly detection using thresholds based on robust statistics.</li><li>Identification of active sensors and temporal and spatial localization of detections.</li>",
+    procOutro:"The results are represented using energy maps that allow visualizing the evolution of disturbances along the fibre and facilitating the analysis of detected events.",
+    energyCaption:"Energy map visualizing the temporal and spatial evolution of detected events along the fibre.",
+    footerBack:"← Jose Palenzuela Porcel",
+    footerCopy:"© 2026 · Portfolio"
+  },
+  es:{
+    back:"← Portafolio",
+    eyebrow:"PROYECTO DE INVESTIGACIÓN · DAS · INFRAESTRUCTURAS CRÍTICAS",
+    title:"FIBERGUARD - Detección de intrusiones mediante DAS",
+    lead:"FIBERGUARD es un proyecto de investigación cuyo objetivo es la monitorización y protección de infraestructuras críticas.",
+    descLabel:"DESCRIPCIÓN",
+    descTitle:"Monitorización perimetral con anillos concéntricos de fibra óptica.",
+    descCopy:"La propuesta plantea una arquitectura basada en dos anillos concéntricos de fibra óptica que permiten monitorizar el perímetro de una instalación y analizar las perturbaciones acústicas y mecánicas asociadas a posibles eventos de intrusión.",
+    archLabel:"ARQUITECTURA DEL SISTEMA",
+    archTitle:"Doble capa de detección alrededor de la instalación protegida.",
+    archIntro:"La arquitectura utiliza dos anillos concéntricos de fibra óptica:",
+    archList:"<li><strong>Anillo exterior:</strong> proporciona una primera capa de monitorización del perímetro.</li><li><strong>Anillo interior:</strong> establece una segunda capa de detección alrededor de la instalación protegida.</li>",
+    archOutro:"Esta configuración permite estudiar la respuesta de cada anillo de forma independiente y explorar la posibilidad de relacionar temporalmente las detecciones obtenidas en ambas capas.",
+    simLabel:"SIMULACIÓN DEL ESCENARIO",
+    simTitle:"Modelado de trayectorias de aproximación y respuesta de sensores.",
+    simCopy:"Se simula el entorno que representa una instalación industrial protegida por los dos anillos de fibra. El simulador permite definir trayectorias de eventos y generar las respuestas en los sensores distribuidos a lo largo de cada anillo. De esta forma, es posible detectar diferentes escenarios de aproximación a la infraestructura.",
+    simCaption:"Escenario industrial simulado con trayectorias de eventos y dos anillos concéntricos de fibra óptica.",
+    procLabel:"PROCESAMIENTO DE SEÑAL Y DETECCIÓN",
+    procTitle:"Detección robusta de anomalías y mapas de energía.",
+    procIntro:"El procesamiento implementado incluye:",
+    procList:"<li>Cálculo de energía mediante ventanas temporales deslizantes.</li><li>Estimación adaptativa del nivel de referencia de cada sensor.</li><li>Detección de anomalías mediante umbrales basados en estadística robusta.</li><li>Identificación de sensores activos y localización temporal y espacial de las detecciones.</li>",
+    procOutro:"Los resultados se representan mediante mapas de energía que permiten visualizar la evolución de las perturbaciones a lo largo de la fibra y facilitar el análisis de los eventos detectados.",
+    energyCaption:"Mapa de energía que visualiza la evolución temporal y espacial de las perturbaciones a lo largo de la fibra.",
+    footerBack:"← Jose Palenzuela Porcel",
+    footerCopy:"© 2026 · Portafolio"
+  }
+};
+let lang="en";
+document.getElementById("lang").addEventListener("click",()=>{
+  lang=lang==="en"?"es":"en";
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>{
+    const k=e.dataset.t;
+    if(T[lang][k]){
+      if(k==="archList"||k==="procList") e.innerHTML=T[lang][k];
+      else e.textContent=T[lang][k];
+    }
+  });
+  document.getElementById("lang").textContent=lang==="en"?"ES":"EN";
+});
+</script>
+</body>
+</html>
